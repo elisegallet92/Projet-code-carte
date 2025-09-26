@@ -1,0 +1,157 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+.fex{
+    background-image:url(image/1185244-bordure-doree-decorative-decoartive-gratuit-vectoriel.jpg) ;
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+}
+.eh{
+    float: left;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 1%;
+    width: 5%;
+
+}
+.Title{text-align: center;
+    margin:1%;
+    width: 50%;
+    font-size: 2pc;
+    color: rgb(94, 57, 1);  
+}
+
+.test{
+    background-color: transparent;
+    height: 700px;
+    position: relative;
+    padding: 10vh;
+    justify-content: center;
+    display: flex;
+}
+
+.texte{
+    display: flex;
+    width: 400px;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 0 0.90rem rgb(116, 89, 3));
+}
+
+.carte{
+    font-size: 30px;
+    color: rgb(231, 187, 58);
+    margin: 30vh;
+    position: absolute;
+    z-index: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 0 0.50rem rgb(63, 52, 28));
+    background-color: rgba(40, 25, 19, .4);
+}
+
+.pioche img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+}
+
+.pioche :hover{
+    width: 420px;
+    margin: -15px;
+    filter: drop-shadow(0 0 0.70rem rgb(231, 187, 58));
+}
+
+.foot{
+    background-image: url(image/bordure.jpg);
+    height: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: flex-end;
+}
+
+.test{
+    position: relative;
+    padding: 10vh;
+    justify-content: center;
+    display: flex;
+}
+
+.encore{
+    width:"1300px";
+    height:"2000px";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.encore img{
+    border: solid;
+    border-radius: 20%;
+    border-color: goldenrod;
+    width: 170px;
+    height: 170px;
+    margin: 40px;
+    filter: drop-shadow(0 0 0.75rem rgb(116, 89, 3))
+}
+
+.encore :hover{
+    border: solid;
+    border-radius: 20%;
+    border-color: goldenrod;
+    width: 180px;
+    height: 180px;
+    margin: 40px;
+    filter: drop-shadow(0 0 0.75rem rgb(116, 89, 3))
+}
+
+.incription{
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    justify-content: center;
+    text-align: center;
+}
+
+.testdeux{
+    border-radius: 15%;
+    box-shadow: 0 4px 15px rgb(238, 188, 5);
+    position: absolute;
+    display: flex;
+    position: sticky;
+    background-color: rgb(236, 203, 143);
+    margin: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
+    height: 80vh;
+    justify-content: center;
+    display: flex;
+}
+
+.autre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+h4 {
+    font-size: 24px;
+    color: #6e5e0b;
+    margin-bottom: 20px;
+    filter: drop-shadow(rgba(0, 0, 0, 0.1));
+}
+
+.label text{
+    color: #ffb700;
+}

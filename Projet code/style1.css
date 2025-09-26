@@ -1,0 +1,85 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+    background-image:url(image/7890675-main-dessiner-style-art-nouveau-cadre-fond-vectoriel.jpg);
+    background-repeat: no-repeat;
+    background-position:center;
+    object-fit: fill;
+    background-attachment: fixed;
+}
+a{font-size: larger;
+    color: rgb(94, 57, 1);
+
+}
+.fex{
+    background-image:url(image/1185244-bordure-doree-decorative-decoartive-gratuit-vectoriel.jpg) ;
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    filter: drop-shadow(0 0 0.75rem rgb(47, 37, 5));
+}
+.eh{
+    float: left;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 1%;
+    width: 5%;
+
+}
+.Title{text-align: center;
+    margin:1%;
+    width: 50%;
+    font-size: 2pc;
+    color: rgb(94, 57, 1);  
+}
+
+.collection{
+    margin: 18vh;
+    height: 100%;
+    display:flex;
+    align-content: center;
+}
+
+.un{
+    text-align: center;
+    width: calc(100%/2);
+}
+
+.collectiondeux :link{
+    text-align: center;
+    font-size: 25px;
+    background-color: goldenrod;
+    
+}
+
+.imagecollection{
+    text-align: center;
+    filter: drop-shadow(0 0 0.75rem rgb(116, 89, 3));
+}
+
+.deux{
+    text-align: center;
+    width: calc(100%/2);
+}
+
+.imagepioche{
+    text-align: center;
+    filter: drop-shadow(0 0 0.75rem rgb(116, 89, 3));
+}
+.foot{
+    background-image: url(image/bordure.jpg);
+    display: flex;
+    height: 120px;
+    justify-content: space-around;
+    filter: drop-shadow(0 0 0.75rem rgb(47, 37, 5));
+}
+
+.chapeau{
+    padding: 40px;
+    font-size: larger;
+    justify-content: space-around;
+    color: rgb(164, 122, 9);
+}
